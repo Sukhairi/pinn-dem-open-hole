@@ -1,0 +1,32 @@
+{
+ "job_id": "s2_pde_adam",
+ "layers": 5,
+ "neurons": 64,
+ "loss": "pde",
+ "optimizer": "adam",
+ "adam_iters": 3000,
+ "lbfgs_iters": 6000,
+ "stage": "lossopt",
+ "n_params": 16962,
+ "max_seconds": 10800,
+ "n_int": 1500,
+ "n_bnd": 120,
+ "net_seed": 0,
+ "pt_seed": 1234,
+ "E": 71000.0,
+ "nu": 0.33,
+ "sigma0": 60.0,
+ "final_loss": 3.304771688866726e-09,
+ "loss_parts": {
+  "pde": 3.304771688866726e-09
+ },
+ "iters": 27000,
+ "wall_time": 9109.827438354492,
+ "e_u_fem": 0.7749370174313719,
+ "e_v_fem": 0.7051999140716335,
+ "e_syy_fem": 0.6957364655596446,
+ "e_u_ana": 0.7469183249831732,
+ "e_v_ana": 0.6894549859787251,
+ "e_syy_ana": 0.6810915945354075,
+ "scf_pinn": 0.37644093467657985
+}

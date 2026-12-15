@@ -1,0 +1,47 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{amsmath,amssymb,bm}
+\usetikzlibrary{arrows.meta,calc,fit,backgrounds}
+\hyphenpenalty=10000\exhyphenpenalty=10000\tolerance=9999
+
+\definecolor{cN}{HTML}{4D4D4D}
+\definecolor{cS}{HTML}{0072B2}
+\definecolor{cW}{HTML}{D55E00}
+\definecolor{cE}{HTML}{009E73}
+
+\tikzset{
+  st/.style={draw=cN, rounded corners=1.6pt, line width=0.5pt, align=center,
+             font=\scriptsize, inner sep=3pt, minimum height=2.5cm, minimum width=3.15cm, text width=3.0cm, fill=black!4},
+  arr/.style={-{Stealth[length=4pt,width=3.4pt]}, line width=0.55pt, draw=cN},
+  tag/.style={font=\scriptsize\bfseries, text=cN},
+}
+
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+
+\node[st] (A) at (1.65,0) {\textbf{Stage 1}\\ \textbf{common ground}\\[1pt]
+  PINN, VPINN, DEM\\ capacity grid, 16 cells\\ objective grid, 9 cells\\ one protocol, 75 runs};
+\node[st] (B) at (5.35,0) {\textbf{Selection}\\[1pt]
+  scorecard fixed in advance\\ K2 to K6 in the rank sum\\ K1, K7 reported only\\ leave-one-out check};
+\node[st] (C) at (9.05,0) {\textbf{Stage 2: tuning}\\[1pt]
+  selected form only\\ activation, points, device\\ calibration, 5 seeds};
+\node[st] (D) at (12.75,0) {\textbf{Transfer}\\[1pt]
+  circle, ellipse A and B\\ $L/a$ from 6 to 180\\ FEM reference per case\\ no retuning};
+\node[st, minimum width=2.4cm, text width=2.2cm, draw=cE, fill=cE!9] (E) at (15.9,0) {\textbf{Outputs}\\[1pt]
+  $K_t$ deviation\\ field errors\\ cost\\ failure map};
+
+\draw[arr] (A) -- (B);
+\draw[arr] (B) -- (C);
+\draw[arr] (C) -- (D);
+\draw[arr] (D) -- (E);
+
+% diagnostics band
+\node[draw=cN, rounded corners=1.6pt, line width=0.5pt, fill=cW!9, font=\scriptsize, align=center, inner sep=3pt,
+      minimum width=16.6cm, text width=16.3cm] (G) at (8.1,-2.35)
+  {\textbf{Diagnostics recorded at every stage:} quadrature gap on a three-times finer rule, cross-evaluated energy, hole-traction rms, $K_t$ and $\delta_K$, near-feature and boundary error sets};
+\draw[arr, draw=cW] (A.south) -- (A.south|-G.north);
+\draw[arr, draw=cW] (B.south) -- (B.south|-G.north);
+\draw[arr, draw=cW] (C.south) -- (C.south|-G.north);
+\draw[arr, draw=cW] (D.south) -- (D.south|-G.north);
+
+\end{tikzpicture}
+\end{document}

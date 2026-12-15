@@ -1,0 +1,17 @@
+{
+ "job_id": "s1_L4_W32",
+ "layers": 4,
+ "neurons": 32,
+ "n_params": 3330,
+ "e_syy_fem": 0.0009974754891183839,
+ "e_u_fem": 0.00020022400348116852,
+ "e_v_fem": 6.585225462481645e-05,
+ "scf_dem": 3.249132938771074,
+ "wall_time": 116.11909222602844,
+ "aturan": "parsimony",
+ "toleransi": 0.15,
+ "error_terbaik_di_grid": 0.0008915070379076649,
+ "job_error_terbaik": "s1_L7_W128",
+ "dipilih_pada": "2026-09-14 09:51:35",
+ "dari": "16 konfigurasi"
+}

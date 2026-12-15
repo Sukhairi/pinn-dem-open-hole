@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this archive, please cite the paper and this archive."
+title: "Code, run records and supplementary material for \"Physics-Informed Neural Solvers for the Peak Stress at Open Holes in Plates: Relevance to Fastener Holes\""
+version: "1.1.0"
+doi: "10.5281/zenodo.25048197"
+date-released: "2026-12-15"
+license: [MIT, CC-BY-4.0]
+authors:
+  - family-names: Sukhairi
+    given-names: Teuku Arriessa
+    orcid: "https://orcid.org/0000-0001-5231-2856"
+    affiliation: "Institut Teknologi Bandung; Universitas Syiah Kuala"
+  - family-names: Wiragunarsa
+    given-names: I Made
+    orcid: "https://orcid.org/0000-0003-3589-6276"
+    affiliation: "Institut Teknologi Bandung"
+  - family-names: Palar
+    given-names: Pramudita Satria
+    affiliation: "Institut Teknologi Bandung"
+  - family-names: Putra
+    given-names: Ichsan Setya
+    orcid: "https://orcid.org/0000-0002-8191-2751"
+    affiliation: "Institut Teknologi Bandung"
+keywords:
+  - physics-informed neural networks
+  - deep energy method
+  - variational PINN
+  - stress concentration
+  - plate with a hole
+  - fastener hole
+  - aircraft structures
+  - biaxial loading

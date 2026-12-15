@@ -1,0 +1,16 @@
+{
+ "job_id": "s1_adaptive_tanh_lbfgs",
+ "act": "adaptive_tanh",
+ "optimizer": "lbfgs",
+ "kelas": "C-inf",
+ "e_syy_fem": 0.0009446240278808862,
+ "e_u_fem": 0.00012644652698095795,
+ "scf_dem": 3.242984637787184,
+ "wall_time": 145.4258270263672,
+ "aturan": "parsimony",
+ "toleransi": 0.15,
+ "error_terbaik_di_grid": 0.0008718377642796007,
+ "job_error_terbaik": "s1_gelu_lbfgs",
+ "dipilih_pada": "2026-09-16 05:44:08",
+ "dari": "21 konfigurasi"
+}

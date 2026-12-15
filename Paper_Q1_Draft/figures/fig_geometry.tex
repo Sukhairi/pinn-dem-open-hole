@@ -1,0 +1,94 @@
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,bm}
+\usetikzlibrary{arrows.meta,calc,patterns}
+% Figure for Computers & Structures: vector, 8 pt lettering at 1:1 (full text width ~ 16 cm),
+% line weights >= 0.4 pt, colour-blind safe blue (Okabe-Ito), readable in grayscale.
+\definecolor{cN}{HTML}{4D4D4D}
+\definecolor{cB}{HTML}{0072B2}
+\tikzset{
+  ln/.style={draw=cN, line width=0.5pt},
+  th/.style={draw=black, line width=1.0pt},
+  ld/.style={-{Stealth[length=4.5pt,width=3.6pt]}, line width=0.8pt, draw=cB},
+  dim/.style={{Stealth[length=3.2pt,width=2.6pt]}-{Stealth[length=3.2pt,width=2.6pt]}, line width=0.45pt, draw=cN},
+  lab/.style={font=\footnotesize, text=black, inner sep=1pt},
+  lead/.style={draw=cN, line width=0.45pt},
+  gnd/.style={draw=cN, line width=0.5pt, postaction={draw=none, pattern=north east lines, pattern color=cN}},
+}
+\newcommand{\rollerL}[1]{% roller on the left edge at height #1
+  \draw[ln] (0,#1) -- (-0.12,#1);
+  \draw[ln, fill=white] (-0.21,#1) circle (0.085);}
+\newcommand{\rollerB}[1]{% roller on the bottom edge at abscissa #1
+  \draw[ln] (#1,0) -- (#1,-0.12);
+  \draw[ln, fill=white] (#1,-0.21) circle (0.085);}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+% ================= (a) full plate =================
+\begin{scope}
+  \def\h{2.5}\def\r{0.6}
+  \fill[black!4] (-\h,-\h) rectangle (\h,\h);
+  \fill[cB!16] (\r,0) -- (\h,0) -- (\h,\h) -- (0,\h) -- (0,\r) arc (90:0:\r) -- cycle;
+  \fill[white] (0,0) circle (\r);
+  \draw[th] (-\h,-\h) rectangle (\h,\h);
+  \draw[th] (0,0) circle (\r);
+  \draw[ln, dash pattern=on 4pt off 2pt] (-\h-0.35,0) -- (\h+0.35,0);
+  \draw[ln, dash pattern=on 4pt off 2pt] (0,-\h-0.35) -- (0,\h+0.35);
+  \draw[draw=cB, line width=1.0pt] (\r,0) -- (\h,0) -- (\h,\h) -- (0,\h) -- (0,\r) arc (90:0:\r);
+  \foreach \x in {-2.0,-1.0,0.6,1.5,2.3}{
+    \draw[ld] (\x,\h) -- (\x,\h+0.6);
+    \draw[ld] (\x,-\h) -- (\x,-\h-0.6);}
+  \node[lab,text=cB,anchor=south] at (0,\h+0.62) {$\sigma_0$};
+  \node[lab,text=cB,anchor=north] at (0,-\h-0.62) {$\sigma_0$};
+  \draw[lead] ({-\r*cos(45)},{-\r*sin(45)}) -- (-1.2,-1.2) node[lab,anchor=north]{hole, radius $R$};
+  \node[lab,text=cB,align=center] at (1.45,1.45) {retained\\quarter};
+  \node[lab,anchor=west] at (\h+0.38,0) {$x$};
+  \node[lab,anchor=west] at (0.06,\h+0.33) {$y$};
+  \draw[dim] (-\h,-\h-1.25) -- (\h,-\h-1.25) node[midway,below=1pt,lab]{$2L$};
+  \node[font=\footnotesize\bfseries,anchor=north west] at (-\h-0.45,\h+1.25) {(a)};
+\end{scope}
+% ================= (b) quarter model =================
+\begin{scope}[shift={(4.9,-2.5)}]
+  \def\L{5.0}\def\R{1.0}
+  % domain
+  \fill[cB!12] (\R,0) -- (\L,0) -- (\L,\L) -- (0,\L) -- (0,\R) arc (90:0:\R) -- cycle;
+  \draw[th] (\R,0) -- (\L,0) -- (\L,\L) -- (0,\L) -- (0,\R);
+  \draw[th] (0,\R) arc (90:0:\R);
+  % symmetry rollers and ground lines
+  \foreach \y in {1.5,2.2,2.9,3.6,4.3}{\rollerL{\y}}
+  \fill[pattern=north east lines, pattern color=cN] (-0.30,1.25) rectangle (-0.42,4.55);
+  \draw[ln] (-0.30,1.25) -- (-0.30,4.55);
+  \foreach \x in {1.6,2.3,3.0,3.7,4.4}{\rollerB{\x}}
+  \fill[pattern=north east lines, pattern color=cN] (1.35,-0.30) rectangle (4.65,-0.42);
+  \draw[ln] (1.35,-0.30) -- (4.65,-0.30);
+  % boundary-condition labels
+  \node[lab,anchor=east,align=right] at (-0.55,2.9) {symmetry\\$u_x=0$\\$\sigma_{xy}=0$};
+  \node[lab,anchor=north] at (3.0,-0.52) {symmetry (ligament): $u_y=0$, $\sigma_{xy}=0$};
+  % top traction
+  \foreach \x in {0.35,1.25,2.15,3.05,3.95,4.8}{\draw[ld] (\x,\L) -- (\x,\L+0.6);}
+  \node[lab,text=cB,anchor=south] at (2.5,\L+0.62) {$\bar{\mathbf t}=(0,\sigma_0)$ on $\Gamma_{\mathrm{top}}$};
+  % right edge
+  \node[lab,rotate=90,anchor=north] at (\L+0.08,2.5) {traction-free $\Gamma_{\mathrm{right}}$ ($x=L$)};
+  % interior labels
+  \node[lab,align=center] at (3.1,3.3) {$\Omega_h$\\plane stress};
+  % hole arc
+  \draw[lead] ({\R*cos(55)},{\R*sin(55)}) -- (1.55,1.95) -- (1.75,1.95)
+        node[lab,anchor=west,align=left]{traction-free hole\\arc $\Gamma_{\mathrm{hole}}$};
+  % radius
+  \draw[ln] (0,0) -- ({\R*cos(20)},{\R*sin(20)});
+  \node[lab] at (0.38,0.36) {$R$};
+  \fill[black] (0,0) circle (0.035);
+  % crown
+  \fill[black] (\R,0) circle (0.065);
+  \draw[lead] (\R,0) -- (1.55,0.75) -- (1.75,0.75)
+        node[lab,anchor=west,align=left]{crown $(R,0)$\\$K_t=\sigma_{yy}(R,0)/\sigma_0$};
+  % dimensions
+  \draw[dim] (0,-1.25) -- (\L,-1.25) node[midway,below=1pt,lab]{$L$};
+  \draw[dim] (\L+0.85,0) -- (\L+0.85,\L) node[midway,right=1pt,lab]{$H=L$};
+  % axes
+  \draw[-{Stealth[length=3.5pt]},line width=0.55pt] (-1.55,-1.0) -- (-0.95,-1.0) node[right,lab]{$x$};
+  \draw[-{Stealth[length=3.5pt]},line width=0.55pt] (-1.55,-1.0) -- (-1.55,-0.4) node[above,lab]{$y$};
+  \node[font=\footnotesize\bfseries,anchor=north west] at (-1.75,\L+1.25) {(b)};
+\end{scope}
+\end{tikzpicture}
+\end{document}

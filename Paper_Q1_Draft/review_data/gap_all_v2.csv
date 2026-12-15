@@ -1,0 +1,150 @@
+file,src,Pi,gap,e_syy,n_quad,case
+DEM/results_D_matched/runs/s1seed_adaptive_tanh_adam_lbfgs_seed1.json,results_D_matched,-0.535462165042704,5.241511669140664e-10,0.0009802998829107218,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_adaptive_tanh_adam_lbfgs_seed2.json,results_D_matched,-0.5354620904529981,1.2229328660851024e-11,0.0011192002076970454,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_adaptive_tanh_adam_lbfgs_seed3.json,results_D_matched,-0.5354623744366127,-1.0401690619943338e-10,0.0010003890505989946,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_adaptive_tanh_adam_lbfgs_seed4.json,results_D_matched,-0.5354620567872366,1.9127488481984756e-10,0.0012241986265853302,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_gelu_adam_lbfgs_seed1.json,results_D_matched,-0.5354624079299946,1.5948797837950224e-11,0.0008525131871601349,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_gelu_adam_lbfgs_seed2.json,results_D_matched,-0.5354623554840998,-7.483247355111189e-11,0.0008773735591998099,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_gelu_adam_lbfgs_seed3.json,results_D_matched,-0.5354623162396105,3.389407643439313e-10,0.0009135562159499564,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_gelu_adam_lbfgs_seed4.json,results_D_matched,-0.5354623797121687,2.172861890414879e-11,0.0008836376563530879,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_silu_adam_lbfgs_seed1.json,results_D_matched,-0.5354621252585047,-3.076205956631384e-11,0.0009172865043239686,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_silu_adam_lbfgs_seed2.json,results_D_matched,-0.5354620470913678,-1.3721401792565757e-10,0.0010452580334282715,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_silu_adam_lbfgs_seed3.json,results_D_matched,-0.5354619632264956,-4.200240155682877e-10,0.001276613892400125,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_silu_adam_lbfgs_seed4.json,results_D_matched,-0.5354621599636391,-3.1850744264261266e-11,0.001046701829229019,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_sin_adam_lbfgs_seed1.json,results_D_matched,-0.5354621356733614,-5.572875494408436e-11,0.0011360652331288872,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_sin_adam_lbfgs_seed2.json,results_D_matched,-0.5354623111916323,-4.56515936164692e-10,0.0011587294913518354,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_sin_adam_lbfgs_seed3.json,results_D_matched,-0.5354621605885157,-5.093903077124651e-11,0.0010256021470106524,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_sin_adam_lbfgs_seed4.json,results_D_matched,-0.5354622807050148,6.071698699372519e-12,0.0010460988981646035,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_tanh_adam_lbfgs_seed1.json,results_D_matched,-0.535462083048247,9.137259837643796e-10,0.0013611892474600126,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_tanh_adam_lbfgs_seed2.json,results_D_matched,-0.535462090719246,2.7434757798872056e-09,0.0011381007285691657,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_tanh_adam_lbfgs_seed3.json,results_D_matched,-0.5354623168394964,3.3161128287773067e-09,0.0010194942907840328,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1seed_tanh_adam_lbfgs_seed4.json,results_D_matched,-0.5354622830118967,2.257757869550403e-09,0.001104169251871722,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_adaptive_tanh_adam.json,results_D_matched,-0.5354622244875473,1.3179072499980293e-08,0.0011227697651133165,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_adaptive_tanh_adam_lbfgs.json,results_D_matched,-0.5354622315496348,1.7330703538931402e-10,0.0010067513868453144,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_adaptive_tanh_lbfgs.json,results_D_matched,-0.5354623528407799,2.5364865763322086e-10,0.0009446240278808862,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_gelu_adam.json,results_D_matched,-0.5354624476454586,3.120306235615544e-10,0.0008736857299502218,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_gelu_adam_lbfgs.json,results_D_matched,-0.5354623528586037,5.655997892262121e-11,0.0008788167255481977,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_gelu_lbfgs.json,results_D_matched,-0.5354624057022253,1.0952838636058004e-10,0.0008718377642796007,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_relu2_adam.json,results_D_matched,-5333.406920508625,1429720508.794676,43487.19916780075,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_relu2_adam_lbfgs.json,results_D_matched,-1260.2009660036706,255352768.63679013,28513.574100309517,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_relu2_lbfgs.json,results_D_matched,nan,nan,nan,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_relu_adam.json,results_D_matched,-0.512104678895037,1.0047845888649931e-09,0.3572021647881051,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_relu_adam_lbfgs.json,results_D_matched,-0.5121047761414886,1.1194874249831344e-08,0.3572771088348544,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_relu_lbfgs.json,results_D_matched,-0.46600264345337084,0.001247506000869314,0.46702590259335564,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_silu_adam.json,results_D_matched,-0.5354623667682664,-9.827616498370162e-11,0.0009371692660718766,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_silu_adam_lbfgs.json,results_D_matched,-0.5354622002900229,2.6918800521968933e-11,0.000885387717023263,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_silu_lbfgs.json,results_D_matched,-0.5354620871365257,4.119071750352532e-11,0.0011859115417700368,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_sin_adam.json,results_D_matched,-0.5354622157544103,1.2389569370441222e-09,0.0010955770784305573,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_sin_adam_lbfgs.json,results_D_matched,-0.5354623345796399,-1.2754730605024633e-10,0.0009845820177373805,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_sin_lbfgs.json,results_D_matched,-0.5354621625974012,-3.806399639927349e-11,0.0010460125408499044,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_siren_adam.json,results_D_matched,0.044312691548660785,0.01981433537913388,1.0750783987455608,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_siren_adam_lbfgs.json,results_D_matched,-0.289964011118896,0.9094970182248284,1.142439454058738,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_siren_lbfgs.json,results_D_matched,-38.835294747505145,57891.40172033412,234.22342038050056,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_softplus_adam.json,results_D_matched,-0.5354621161776396,-4.875245762647751e-10,0.0014003432259900499,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_softplus_adam_lbfgs.json,results_D_matched,-0.5354544679888067,3.566184014758278e-10,0.004227959960624179,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_softplus_lbfgs.json,results_D_matched,-0.5354541819809633,4.84573492443019e-10,0.005042766221573865,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_tanh_adam.json,results_D_matched,-0.5354627259683675,4.94574660669933e-07,0.0011356412869977638,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_tanh_adam_lbfgs.json,results_D_matched,-0.535462113534966,2.6470099445674578e-09,0.0010871611941665645,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s1_tanh_lbfgs.json,results_D_matched,-0.5354621867506768,2.3819124450596973e-10,0.001123865356824807,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s2ctl_relu2_fixed.json,results_D_matched,-0.9468128697265659,9.552191617406816,11.461521443418441,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s2ctl_relu2_resampled.json,results_D_matched,nan,nan,nan,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s2ctl_relu_fixed.json,results_D_matched,-0.5117695893411488,-0.0003021475520602612,0.3574916849568283,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s2ctl_relu_resampled.json,results_D_matched,-0.5132093233211654,0.0020917085277413205,0.3555004260606477,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s2ctl_siren_fixed.json,results_D_matched,-0.44633140328604687,3.7289272966347498,1.89671263664467,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s2ctl_siren_resampled.json,results_D_matched,-0.5818810761747135,0.2272415623213181,0.5368301502393679,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s2_gelu_L4_W32.json,results_D_matched,-0.5354621068980095,-1.9198642675632982e-10,0.0010204861642436678,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s2_gelu_L7_W128.json,results_D_matched,-0.5354622839295394,3.315780983115246e-11,0.0008624275479533002,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s2_relu_L4_W32.json,results_D_matched,-0.5121243604426586,-1.3227808950411202e-06,0.35705930894969595,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s2_relu_L7_W128.json,results_D_matched,-0.5119533376738645,1.4840693945639138e-05,0.35681050032329553,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s2_tanh_L4_W32.json,results_D_matched,-0.5354620628731026,3.6385316981579763e-10,0.001232517694210758,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/s2_tanh_L7_W128.json,results_D_matched,-0.5354622679460188,1.4703179784802956e-09,0.0008998746582686845,1458,lingkaran6_ablation
+DEM/results_D_matched/runs/sS_gelu_seed0.json,results_D_matched,-0.5354624130546025,5.551115123125783e-16,0.0008449087001825794,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sS_gelu_seed1.json,results_D_matched,-0.5354623686000104,-1.3322676295501878e-15,0.0008648175417954973,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sS_gelu_seed2.json,results_D_matched,-0.5354623348486346,-1.3322676295501878e-15,0.0009129079082976363,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sS_gelu_seed3.json,results_D_matched,-0.5354623500187247,1.965094753586527e-14,0.0008889712098617275,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sS_gelu_seed4.json,results_D_matched,-0.5354581745374707,2.708944180085382e-14,0.0034119877682997064,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sS_sin_seed0.json,results_D_matched,-0.5354623355239758,6.661338147750939e-16,0.0009337015488101703,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sS_sin_seed1.json,results_D_matched,-0.5354622760123695,8.992806499463768e-15,0.0011046217248812309,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sS_sin_seed2.json,results_D_matched,-0.5354623055228318,8.881784197001252e-16,0.0009468914354895918,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sS_sin_seed3.json,results_D_matched,-0.5354622539650068,1.3322676295501878e-15,0.0009945396039975948,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sS_sin_seed4.json,results_D_matched,-0.535462304475729,1.4432899320127035e-15,0.0010043164489018646,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sS_tanh_seed0.json,results_D_matched,-0.5354623375219394,-3.377298440909726e-13,0.0009386139708568754,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sS_tanh_seed1.json,results_D_matched,-0.5354623706487461,-6.106226635438361e-15,0.0009469573876663823,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sS_tanh_seed2.json,results_D_matched,-0.5354622648019782,-1.7008616737257398e-13,0.0010293376425855897,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sS_tanh_seed3.json,results_D_matched,-0.5354622610961666,4.807265696626928e-14,0.0010204902583631247,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sS_tanh_seed4.json,results_D_matched,-0.5354623853918219,-6.59472476627343e-13,0.0009544510612320183,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sT_sin_seed0.json,results_D_matched,-0.5354623414967306,8.881784197001252e-16,0.0009305083746719135,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sT_sin_seed1.json,results_D_matched,-0.5354622479652305,1.1102230246251565e-15,0.0010096728837130974,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sT_sin_seed2.json,results_D_matched,-0.5354621989145724,-1.1102230246251565e-16,0.0012395917454546262,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sT_tanh_seed0.json,results_D_matched,-0.5354622237865241,3.752553823233029e-14,0.0010567863443369859,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sT_tanh_seed1.json,results_D_matched,-0.5354623391735474,-1.1612932837579137e-13,0.0010510653980114616,3698,lingkaran6_ablation
+DEM/results_D_matched/runs/sT_tanh_seed2.json,results_D_matched,-0.5354622629602535,-5.158096172408477e-13,0.0009800279791154264,3698,lingkaran6_ablation
+Geometri/hasil_geometri/ellipsA/ellipsA_jadwalproduksi_seed0.json,transfer,-0.5000059963735628,8.435127041295232e-10,0.6440753734190259,5760,ellipsA
+Geometri/hasil_geometri/ellipsA/ellipsA_pendek_seed0.json,transfer,-0.5000266973464556,-1.2822657380340274e-09,0.2159392824181785,5760,ellipsA
+Geometri/hasil_geometri/ellipsA/ellipsA_pendek_seed1.json,transfer,-0.5000275881103473,2.7662601098654704e-09,0.16556410660323587,5760,ellipsA
+Geometri/hasil_geometri/ellipsA/ellipsA_pendek_seed2.json,transfer,-0.5000290554255498,-1.6824247550673022e-09,0.1177900482277763,5760,ellipsA
+Geometri/hasil_geometri/ellipsA/ellipsA_pendek_seed3.json,transfer,-0.5000281604847927,1.5887785531631948e-09,0.1537604570865537,5760,ellipsA
+Geometri/hasil_geometri/ellipsA/ellipsA_pendek_seed4.json,transfer,-0.500026220567621,4.164762201774863e-09,0.26191276934074464,5760,ellipsA
+Geometri/hasil_geometri/ellipsA6/ellipsA6_baku_seed0.json,transfer,-0.5288859293872674,7.91820953249811e-09,0.001788446750850367,5760,ellipsA6
+Geometri/hasil_geometri/ellipsA6/ellipsA6_baku_seed1.json,transfer,-1.0272742073671755,3727.7672489992237,35.24542447055417,5760,ellipsA6
+Geometri/hasil_geometri/ellipsA6/ellipsA6_baku_seed2.json,transfer,-0.9383171435928703,1380.0590729937046,30.9085349315222,5760,ellipsA6
+Geometri/hasil_geometri/ellipsA6/ellipsA6_baku_seed3.json,transfer,-0.5288860067480563,8.49973813554783e-09,0.0021791244132415484,5760,ellipsA6
+Geometri/hasil_geometri/ellipsA6/ellipsA6_baku_seed4.json,transfer,-17.090692743425244,16427030.144982582,351.7390800782582,5760,ellipsA6
+Geometri/hasil_geometri/ellipsA6/ellipsA6_seed0.json,transfer,-0.5288861334897998,-4.884981308350689e-15,0.0014070582005183143,5760,ellipsA6
+Geometri/hasil_geometri/ellipsA6/ellipsA6_seed1.json,transfer,-0.5288861238962783,-8.881784197001252e-16,0.0014880485375898351,5760,ellipsA6
+Geometri/hasil_geometri/ellipsA6/ellipsA6_seed2.json,transfer,-0.5288861252122289,-7.771561172376096e-16,0.0014526436976859253,5760,ellipsA6
+Geometri/hasil_geometri/ellipsA6/ellipsA6_seed3.json,transfer,-0.5288861755178793,-1.2212453270876722e-15,0.0009563051748718334,5760,ellipsA6
+Geometri/hasil_geometri/ellipsA6/ellipsA6_seed4.json,transfer,-0.5288860062865905,4.440892098500626e-16,0.0014655386097094172,5760,ellipsA6
+Geometri/hasil_geometri/ellipsB/ellipsB_pendek_seed0.json,transfer,-0.5000471682777855,-1.0518252935298733e-12,0.043898351294159574,5760,ellipsB
+Geometri/hasil_geometri/ellipsB/ellipsB_pendek_seed1.json,transfer,-0.500046935288018,-2.7385871348428736e-12,0.04884436421544697,5760,ellipsB
+Geometri/hasil_geometri/ellipsB/ellipsB_pendek_seed2.json,transfer,-0.500046444445745,1.1177503367321151e-11,0.05037180930283158,5760,ellipsB
+Geometri/hasil_geometri/ellipsB/ellipsB_pendek_seed3.json,transfer,-0.5000476147080093,-4.345079851475475e-12,0.03692780004786282,5760,ellipsB
+Geometri/hasil_geometri/ellipsB/ellipsB_pendek_seed4.json,transfer,-0.5000472936898228,-2.0028867453447674e-11,0.04508141200011547,5760,ellipsB
+Geometri/hasil_geometri/ellipsB6/ellipsB6_baku_seed0.json,transfer,-0.5498946510348333,-1.0267747763137436e-09,0.0008127632304082405,5760,ellipsB6
+Geometri/hasil_geometri/ellipsB6/ellipsB6_baku_seed1.json,transfer,-0.5498945693583808,9.786695343017016e-09,0.0008480855266515602,5760,ellipsB6
+Geometri/hasil_geometri/ellipsB6/ellipsB6_baku_seed2.json,transfer,-356.1214495689928,598530.3303666027,18510.986779172923,5760,ellipsB6
+Geometri/hasil_geometri/ellipsB6/ellipsB6_baku_seed3.json,transfer,-0.5498945422690341,1.0863940969052521e-08,0.0009686264531549345,5760,ellipsB6
+Geometri/hasil_geometri/ellipsB6/ellipsB6_baku_seed4.json,transfer,-0.5498945358031276,1.8575396776299158e-10,0.000869962470599463,5760,ellipsB6
+Geometri/hasil_geometri/ellipsB6/ellipsB6_seed0.json,transfer,-0.5498946369547171,-4.440892098500626e-16,0.0005788426036339195,5760,ellipsB6
+Geometri/hasil_geometri/ellipsB6/ellipsB6_seed1.json,transfer,-0.5498945820604495,-6.661338147750939e-16,0.0007674954654413402,5760,ellipsB6
+Geometri/hasil_geometri/ellipsB6/ellipsB6_seed2.json,transfer,-0.5498946802514791,-7.771561172376096e-16,0.0007041708201751156,5760,ellipsB6
+Geometri/hasil_geometri/ellipsB6/ellipsB6_seed3.json,transfer,-0.5498946605467456,-6.661338147750939e-16,0.0008073559649061845,5760,ellipsB6
+Geometri/hasil_geometri/ellipsB6/ellipsB6_seed4.json,transfer,-0.5498946562825249,-9.992007221626409e-16,0.0009163291730738884,5760,ellipsB6
+Geometri/hasil_geometri/lingkaran/lingkaran_ansatz_skala_seed0.json,transfer,-0.5000121017082635,-6.072486957720002e-11,0.5511856768782399,5760,lingkaran
+Geometri/hasil_geometri/lingkaran/lingkaran_jadwalproduksi_seed0.json,transfer,-0.5000122725885151,9.316427629357804e-10,0.5508613391957223,5760,lingkaran
+Geometri/hasil_geometri/lingkaran/lingkaran_jadwalproduksi_seed1.json,transfer,-0.5000123830224421,-2.5827751048979053e-10,0.5513559581635209,5760,lingkaran
+Geometri/hasil_geometri/lingkaran/lingkaran_jadwalproduksi_seed2.json,transfer,-0.5000126879514122,1.6797563340276156e-11,0.5488880306803638,5760,lingkaran
+Geometri/hasil_geometri/lingkaran/lingkaran_jadwalproduksi_seed3.json,transfer,-0.5000125593459122,7.331490969875176e-11,0.5511206946152909,5760,lingkaran
+Geometri/hasil_geometri/lingkaran/lingkaran_jadwalproduksi_seed4.json,transfer,-0.5000124694691783,7.967683179899154e-10,0.5487929549863051,5760,lingkaran
+Geometri/hasil_geometri/lingkaran/lingkaran_pendek_lr1e3_seed0.json,transfer,-0.5000339515904673,-3.8445010508425526e-09,0.08087888681016378,5760,lingkaran
+Geometri/hasil_geometri/lingkaran/lingkaran_pendek_seed0.json,transfer,-0.5000345836800316,-1.2978698116228315e-09,0.0814586691156849,5760,lingkaran
+Geometri/hasil_geometri/lingkaran/lingkaran_pendek_seed1.json,transfer,-0.5000351842647819,-6.162459431635625e-11,0.06586399162138819,5760,lingkaran
+Geometri/hasil_geometri/lingkaran/lingkaran_pendek_seed2.json,transfer,-0.5000354220254747,-5.5938609300199e-10,0.04455751696386644,5760,lingkaran
+Geometri/hasil_geometri/lingkaran/lingkaran_pendek_seed3.json,transfer,-0.5000357483776486,1.4369216927434536e-10,0.038023856510497646,5760,lingkaran
+Geometri/hasil_geometri/lingkaran/lingkaran_pendek_seed4.json,transfer,-0.5000346999890423,-3.753951260954125e-09,0.08830715307488105,5760,lingkaran
+Geometri/hasil_geometri/lingkaran12/lingkaran12_pendek_seed0.json,transfer,-0.5083436800782215,-9.992007221626409e-16,0.0020110258133684026,5760,lingkaran12
+Geometri/hasil_geometri/lingkaran24/lingkaran24_pendek_seed0.json,transfer,-0.5020552108943332,-6.661338147750939e-16,0.003583341890111892,5760,lingkaran24
+Geometri/hasil_geometri/lingkaran48/lingkaran48_pendek_seed0.json,transfer,-0.5005117353347044,1.0325074129013956e-14,0.009646933598488288,5760,lingkaran48
+Geometri/hasil_geometri/lingkaran6/lingkaran6_baku_seed0.json,transfer,-0.5354623168872786,-1.6542323066914832e-14,0.0008377853379227857,5760,lingkaran6
+Geometri/hasil_geometri/lingkaran6/lingkaran6_seed0.json,transfer,-0.535462243196293,-7.771561172376096e-16,0.0009303736835153667,5760,lingkaran6
+Geometri/hasil_geometri/lingkaran6/lingkaran6_seed1.json,transfer,-0.535462347011665,-6.661338147750939e-16,0.0007194159203305634,5760,lingkaran6
+Geometri/hasil_geometri/lingkaran6/lingkaran6_seed2.json,transfer,-0.535462316535224,-7.771561172376096e-16,0.0006082512086858647,5760,lingkaran6
+Geometri/hasil_geometri/lingkaran6/lingkaran6_seed3.json,transfer,-0.5354623585254839,-6.661338147750939e-16,0.0006885710742941532,5760,lingkaran6
+Geometri/hasil_geometri/lingkaran6/lingkaran6_seed4.json,transfer,-0.5354624182705761,-7.771561172376096e-16,0.0008029618487017693,5760,lingkaran6
+Geometri/hasil_geometri/lingkaran12/lingkaran12_pendek_seed1.json,transfer,-0.5083436430597281,-1.1102230246251565e-15,0.002762969334660017,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran12
+Geometri/hasil_geometri/lingkaran12/lingkaran12_pendek_seed2.json,transfer,-0.5083438053146598,-8.881784197001252e-16,0.0023230583392282057,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran12
+Geometri/hasil_geometri/lingkaran12/lingkaran12_pendek_seed3.json,transfer,-0.5083437431318352,-8.881784197001252e-16,0.0019690851717019363,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran12
+Geometri/hasil_geometri/lingkaran12/lingkaran12_pendek_seed4.json,transfer,-0.5083439788043584,-7.771561172376096e-16,0.0017816625396026818,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran12
+Geometri/hasil_geometri/lingkaran24/lingkaran24_pendek_seed1.json,transfer,-0.5020551456299642,-1.1102230246251565e-15,0.004484551013556752,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran24
+Geometri/hasil_geometri/lingkaran24/lingkaran24_pendek_seed2.json,transfer,-0.5020551582009939,-1.1102230246251565e-15,0.0047093800132197005,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran24
+Geometri/hasil_geometri/lingkaran24/lingkaran24_pendek_seed3.json,transfer,-0.5020551916385484,-8.881784197001252e-16,0.003039417515672635,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran24
+Geometri/hasil_geometri/lingkaran24/lingkaran24_pendek_seed4.json,transfer,-0.5020551696278049,-8.881784197001252e-16,0.003482667737775782,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran24
+Geometri/hasil_geometri/lingkaran48/lingkaran48_pendek_seed1.json,transfer,-0.500511804323344,1.6986412276764895e-14,0.007357750700395897,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran48
+Geometri/hasil_geometri/lingkaran48/lingkaran48_pendek_seed2.json,transfer,-0.500511670806634,-2.6645352591003757e-15,0.012758114226743658,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran48
+Geometri/hasil_geometri/lingkaran48/lingkaran48_pendek_seed3.json,transfer,-0.5005117837291554,-2.4868995751603507e-14,0.009305581106087958,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran48
+Geometri/hasil_geometri/lingkaran48/lingkaran48_pendek_seed4.json,transfer,-0.5005118088112981,-3.0531133177191805e-14,0.004882551881568725,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran48
+Geometri/hasil_geometri/lingkaran6/lingkaran6_pendek_seed0.json,transfer,-0.5354618888906977,-1.1102230246251565e-15,0.0013355324707717995,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran6
+Geometri/hasil_geometri/lingkaran6/lingkaran6_pendek_seed1.json,transfer,-0.5354621168612721,-6.661338147750939e-16,0.0008792587964779767,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran6
+Geometri/hasil_geometri/lingkaran6/lingkaran6_pendek_seed2.json,transfer,-0.5354617589730004,-7.771561172376096e-16,0.0011939927169969517,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran6
+Geometri/hasil_geometri/lingkaran6/lingkaran6_pendek_seed3.json,transfer,-0.535462089466141,-7.771561172376096e-16,0.0009542897459651498,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran6
+Geometri/hasil_geometri/lingkaran6/lingkaran6_pendek_seed4.json,transfer,-0.5354619070467443,-6.661338147750939e-16,0.0011723948939679812,"{'n_rho': 48, 'n_theta': 48, 'n_far': 24, 'rho_power': 2.0, 'n_edge': 240}",lingkaran6

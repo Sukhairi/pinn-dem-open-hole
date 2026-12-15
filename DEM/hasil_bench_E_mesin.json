@@ -1,0 +1,18 @@
+{
+ "torch": "2.11.0+cu130",
+ "cuda_build": "13.0",
+ "cuda_available": true,
+ "cpu": "x86_64",
+ "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+ "num_threads": 6,
+ "num_interop_threads": 12,
+ "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+ "capability": [
+  8,
+  9
+ ],
+ "total_mem_GB": 8.0,
+ "multi_processor_count": 24,
+ "tf32_matmul": false,
+ "tf32_cudnn": true
+}

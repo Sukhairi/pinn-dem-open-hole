@@ -1,0 +1,22 @@
+{
+ "s3_produksi": {
+  "stage": "final",
+  "layers": 4,
+  "neurons": 32,
+  "loss": "energy",
+  "optimizer": "adam_lbfgs",
+  "adam_iters": 4000,
+  "lbfgs_iters": 12000,
+  "max_seconds": 6000,
+  "quad": "matched",
+  "n_rho": 43,
+  "n_theta": 43,
+  "n_edge": 240,
+  "n_data": 200,
+  "net_seed": 0,
+  "lr": 0.003,
+  "patience": 100000,
+  "log_every": 200,
+  "save_field": true
+ }
+}

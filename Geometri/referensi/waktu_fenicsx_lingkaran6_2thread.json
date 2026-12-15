@@ -1,0 +1,23 @@
+{
+  "kasus": "lingkaran6",
+  "lc_fitur": 0.01,
+  "ulang": 5,
+  "median_s": {
+    "mesh": 2.4433311539999636,
+    "assemble_solve": 11.337046023000028,
+    "stress_recovery": 0.6118277279999802,
+    "total": 14.392204904999971
+  },
+  "runs_total_s": [
+    38.479,
+    31.856,
+    14.392,
+    11.695,
+    11.572
+  ],
+  "n_nodes_P1": 22689,
+  "n_dofs_P2": 180530,
+  "scf": 3.245288424239688,
+  "cpu": "AMD Ryzen 5 8645HS w/ Radeon 760M Graphics",
+  "omp_threads": "2"
+}

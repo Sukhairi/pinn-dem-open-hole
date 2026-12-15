@@ -1,0 +1,6 @@
+orde_turunan,ruang_uji,metode,job_id,sumber,e_ux_pct,e_syy_pct,scf,wall_time_s,n_fevals,t_per_feval_ms,threads
+2,kolokasi,PINN bentuk kuat,m1_strong_pde_bc_adam_lbfgs,Atribusi/results_M/runs/m1_strong_pde_bc_adam_lbfgs.json,0.38265522597239,0.14462300424465,3.2421949906758654,980.0902004241944,9695.0,101.0923362995558,6.0
+1,kolokasi,PINN bentuk campuran,m1_mixed_pde_bc_adam_lbfgs,Atribusi/results_M/runs/m1_mixed_pde_bc_adam_lbfgs.json,0.29781260830847,0.39917646990611,3.210754142550648,451.5065987110138,9691.0,46.5903001456004,6.0
+2,lemah,VPINN V-1,s5_V1bc_area_adam_lbfgs,VPINN/results_V_matched/runs/s5_V1bc_area_adam_lbfgs.json,0.8823783201970199,0.30373588058975004,3.239733809047174,1385.787410736084,9615.0,144.1276558227856,6.0
+1,lemah,VPINN V-2,s5_V2_adam_lbfgs,VPINN/results_V_matched/runs/s5_V2_adam_lbfgs.json,1.24878911011612,0.47347228675766,3.1955470801575863,254.93370461463928,9748.0,26.1524112243167,6.0
+1,energi,DEM,s5_DEM_energy_adam_lbfgs,VPINN/results_V_matched/runs/s5_DEM_energy_adam_lbfgs.json,0.01428723361403,0.1001585240551,3.246047592869861,231.18040227890012,10172.0,22.7271335311541,6.0

@@ -1,0 +1,11 @@
+{
+ "n_runs": 69,
+ "n_good": 41,
+ "n_fail": 28,
+ "trac_rms_good_max": 0.09144145842216284,
+ "trac_rms_La180_min": 0.24009774996626468,
+ "n_La180": 23,
+ "n_fail_missed_by_gap": 24,
+ "n_missed_by_gap_flagged_by_trac": 23,
+ "n_fail_flagged_by_either": 27
+}

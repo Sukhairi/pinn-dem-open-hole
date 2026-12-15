@@ -1,0 +1,92 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{amsmath,amssymb,bm}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\hyphenpenalty=10000\exhyphenpenalty=10000\tolerance=9999
+
+% Okabe-Ito color-blind safe palette, fills are light so the figure survives grayscale
+\definecolor{cS}{HTML}{0072B2}
+\definecolor{cW}{HTML}{D55E00}
+\definecolor{cE}{HTML}{009E73}
+\definecolor{cN}{HTML}{4D4D4D}
+
+\tikzset{
+  base/.style={draw=cN, rounded corners=1.6pt, line width=0.5pt, align=center,
+               font=\small, inner sep=3pt, minimum height=1.7cm},
+  chain/.style={base, fill=black!4, minimum width=3.6cm, text width=3.45cm},
+  cardS/.style={base, draw=cS, fill=cS!9,  minimum width=5.5cm, text width=5.35cm, minimum height=2.45cm},
+  cardW/.style={base, draw=cW, fill=cW!9,  minimum width=5.5cm, text width=5.35cm, minimum height=2.45cm},
+  cardE/.style={base, draw=cE, fill=cE!9,  minimum width=5.5cm, text width=5.35cm, minimum height=2.45cm},
+  outbox/.style={base, fill=black!4, minimum width=4.7cm, text width=4.55cm},
+  arr/.style={-{Stealth[length=4pt,width=3.4pt]}, line width=0.55pt, draw=cN},
+  fb/.style={-{Stealth[length=4pt,width=3.4pt]}, line width=0.55pt, draw=cN, dash pattern=on 3pt off 2pt},
+  head/.style={font=\small\bfseries, text=cN, anchor=south, align=center},
+}
+
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+
+% ---------- column (a): shared discretization and network ----------
+\node[chain] (D)  at (2.0,8.95) {\textbf{Domain and quadrature}\\ transfinite polar map\\ \mbox{$r=(1-\rho)R_h+\rho R_{\mathrm{out}}$}\\ points \mbox{$\mathbf{x}_i$}, weights \mbox{$w_i$}};
+\node[chain] (IM) at (2.0,6.62) {\textbf{Input map}\\ \mbox{$(x,y)\mapsto[-1,1]^2$}\\ log-radial map near the hole};
+\node[chain] (NN) at (2.0,4.42) {\textbf{Network} \mbox{$N_\theta=(N_u,N_v)$}\\ fully connected, \mbox{$5\times64$}\\ \mbox{$\tanh$}, Xavier, float64};
+\node[chain] (HA) at (2.0,2.21) {\textbf{Hard ansatz}\\ \mbox{$\hat u=\hat x\,N_u,\ \hat v=\hat y\,N_v$}\\ symmetry conditions exact};
+\node[chain] (AD) at (2.0,0.00) {\textbf{Autodiff}\\ order 1: \mbox{$\hat{\bm\varepsilon},\hat{\bm\sigma}$}\\ order 2: \mbox{$\nabla\!\cdot\hat{\bm\sigma}$} (strong only)};
+
+\draw[arr] (D)  -- (IM);
+\draw[arr] (IM) -- (NN);
+\draw[arr] (NN) -- (HA);
+\draw[arr] (HA) -- (AD);
+
+% ---------- column (b): three formulations ----------
+\node[cardS] (S) at (7.3,7.05) {\textbf{\color{cS}Strong form (PINN)}\\[1pt]
+  residual \mbox{$\mathbf r_i=\nabla\!\cdot\hat{\bm\sigma}(\mathbf x_i)$}, second-order AD\\
+  tractions by penalty weights\\[2pt]
+  \mbox{$\mathcal L_{\mathrm S}=w_{\mathrm{pde}}\langle\lVert\mathbf r_i\rVert^2\rangle+w_{\mathrm{bc}}\mathcal L_{\mathrm{bc}}$}};
+\node[cardW] (W) at (7.3,4.05) {\textbf{\color{cW}Weak form (VPINN, V-2)}\\[1pt]
+  \mbox{$R_k=\int_\Omega\hat{\bm\sigma}\!:\!\bm\varepsilon(\mathbf v_k)\,\mathrm d\Omega-\int_{\Gamma_{\mathrm{top}}}\hat{\bar{\mathbf t}}\!\cdot\!\mathbf v_k\,\mathrm d\Gamma$}\\
+  first-order AD, fixed hat test space\\[2pt]
+  \mbox{$\mathcal L_{\mathrm V}=K^{-1}\sum_{k}(R_k/s_k)^2$}};
+\node[cardE] (E) at (7.3,1.05) {\textbf{\color{cE}Energy form (DEM)}\\[1pt]
+  \mbox{$\psi_i=\tfrac12\hat{\bm\sigma}\!:\!\hat{\bm\varepsilon}$} at \mbox{$\mathbf x_i$}, first-order AD\\
+  tractions natural, no penalty term\\[2pt]
+  \mbox{$\mathcal L_{\mathrm{DEM}}=\hat\Pi_h[\hat{\mathbf u}_\theta]$}\\ \mbox{$=\sum_i w_i\,\psi_i-\sum_j w_j\,\hat{\bar{\mathbf t}}\!\cdot\!\hat{\mathbf u}_j$}};
+
+% fan-out bus
+\draw[cN, line width=0.55pt] (AD.east) -- ++(0.55,0) coordinate (b0);
+\draw[cN, line width=0.55pt] (b0) -- (b0|-S.west);
+\draw[arr] (b0|-S.west) -- (S.west);
+\draw[arr] (b0|-W.west) -- (W.west);
+\draw[arr] (b0|-E.west) -- (E.west);
+
+% ---------- column (c): optimizer and diagnostics ----------
+\node[outbox, minimum height=4.1cm] (OP) at (13.15,6.15) {\textbf{Optimizer}\\[1pt]
+  Adam (cosine, \mbox{$3\times10^{-3}$}), then\\ L-BFGS (strong Wolfe, history 50)\\
+  fixed points, fixed test space\\[2pt]
+  \mbox{$\theta^\star=\arg\min_\theta\,\mathcal L$}\\[2pt]
+  per-geometry budget (Section on transfer)};
+\node[outbox, minimum height=3.7cm] (DG) at (13.15,1.55) {\textbf{Recorded diagnostics}\\[1pt]
+  quadrature gap \mbox{$g=\hat\Pi_{h/3}-\hat\Pi_h$}\\
+  cross-evaluated \mbox{$\hat\Pi$} on a fine rule\\
+  hole-traction rms\\
+  \mbox{$K_t$} and \mbox{$\delta_K$}\\
+  \mbox{$e_{\sigma_{yy}},e_{u_x}$} against FEM on three node sets};
+
+% merge bus
+\draw[cN, line width=0.55pt] (S.east) -- ++(0.55,0) coordinate (m0);
+\draw[cN, line width=0.55pt] (W.east) -- (W.east-|m0);
+\draw[cN, line width=0.55pt] (E.east) -- (E.east-|m0);
+\draw[cN, line width=0.55pt] (m0) -- (m0|-E.east);
+\draw[arr] (m0|-OP.west) -- (OP.west);
+\draw[arr] (OP.south) -- node[right,font=\small,text=cN]{\mbox{$\theta^\star$}} (DG.north);
+
+% parameter-update feedback
+\draw[fb] (OP.north) -- ++(0,2.15) coordinate (f0) -- (f0-|-0.1,0) |- (NN.west);
+\node[font=\small,text=cN,fill=white,inner sep=1pt] at ($(f0)!0.5!(f0-|-0.1,0)$) {parameter update \mbox{$\theta\leftarrow\theta-\eta\,\nabla_\theta\mathcal L$} (Adam), L-BFGS step};
+
+% column headings
+\node[head] at (2.0,10.85)  {(a) Shared discretization\\and network};
+\node[head] at (7.3,10.85)  {(b) Formulation-specific\\objective};
+\node[head] at (13.15,10.85) {(c) Optimization and\\diagnostics};
+
+\end{tikzpicture}
+\end{document}

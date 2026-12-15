@@ -1,0 +1,9 @@
+runs 149, failures (dK > 1 % or no finite field) 57
+gap > 1e-6, all runs, label failure:   TP 17  FN 40  FP 0  TN 92  AUC 0.830
+gap > 1e-6, all runs, label exploited: TP 9  FN 2  FP 8  TN 130  AUC 0.998
+gap threshold fixed on stage 2: max sound 9.24e-07, min exploited 3.91e-01, threshold 6.01e-04
+  tested on 69 transfer runs, label exploited: TP 4  FN 0  FP 0  TN 65
+traction > 0.091, 69 transfer runs: TP 28  FN 7  FP 0  TN 34  AUC 0.987
+traction threshold fixed at L/a = 6 (31 runs): 0.0185
+  tested on 38 held-out runs: TP 29  FN 0  FP 5  TN 4  AUC 0.981
+  traction > 0.091 on the same held-out runs: TP 24  FN 5  FP 0  TN 9

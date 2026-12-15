@@ -1,0 +1,89 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{amsmath,amssymb,bm}
+\usetikzlibrary{arrows.meta,calc,positioning,fit}
+\hyphenpenalty=10000\exhyphenpenalty=10000\tolerance=9999
+% Okabe-Ito palette, same as fig_pipeline.tex
+\definecolor{cS}{HTML}{0072B2}
+\definecolor{cW}{HTML}{D55E00}
+\definecolor{cE}{HTML}{009E73}
+\definecolor{cN}{HTML}{4D4D4D}
+\definecolor{cP}{HTML}{CC79A7}
+\tikzset{
+  base/.style={draw=cN, rounded corners=1.6pt, line width=0.5pt, align=center, font=\small, inner sep=3pt},
+  box/.style={base, fill=black!4, text width=#1},
+  box/.default=2.9cm,
+  dom/.style={base, draw=cS, fill=cS!8, text width=3.0cm},
+  edg/.style={base, draw=cW, fill=cW!8, text width=3.0cm},
+  loss/.style={base, draw=cE, fill=cE!10, text width=3.3cm},
+  opt/.style={base, draw=cP, fill=cP!10, text width=3.6cm},
+  arr/.style={-{Stealth[length=4pt,width=3.4pt]}, line width=0.55pt, draw=cN},
+  arrS/.style={arr, draw=cS}, arrW/.style={arr, draw=cW},
+  fb/.style={arr, dash pattern=on 3pt off 2pt},
+  neu/.style={circle, draw=cN!70, fill=white, line width=0.4pt, minimum size=4.2pt, inner sep=0pt},
+  io/.style={circle, draw=cN, fill=white, line width=0.5pt, minimum size=14pt, inner sep=0pt, font=\scriptsize},
+  lab/.style={font=\scriptsize, text=cN, align=center},
+}
+\pgfdeclarelayer{bg}\pgfdeclarelayer{mid}\pgfsetlayers{bg,mid,main}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+
+% ---------------- inputs ----------------
+\node[dom] (D) at (0,5.0) {\textbf{\color{cS}Domain points}\\ $\mathbf x_i$, weights $w_i$\\ \scriptsize graded Gauss rule on the\\[-2pt] \scriptsize transfinite polar map};
+\node[edg] (T) at (0,2.2) {\textbf{\color{cW}Traction-edge points}\\ $\mathbf x_j\in\Gamma_{\mathrm{top}}$, weights $w_j$\\ \scriptsize Gauss rule on the loaded edge};
+
+% ---------------- input map ----------------
+\node[box=3.3cm] (IM) at (3.95,3.6) {\textbf{Scaling and input map}\\[1pt] $\hat x=x/L,\ \hat y=y/L$\\ $\xi=2\hat x-1,\ \eta=2\hat y-1$\\[1pt] \scriptsize transfer configuration adds\\[-2pt] \scriptsize log-radius, $\cos2\phi$, $\sin2\phi$};
+\draw[arrS] (D.east) -| ($(IM.west)+(-0.35,0.25)$) -- ($(IM.west)+(0,0.25)$);
+\draw[arrW] (T.east) -| ($(IM.west)+(-0.35,-0.25)$) -- ($(IM.west)+(0,-0.25)$);
+
+% ---------------- network ----------------
+\begin{scope}[shift={(6.75,3.6)}]
+  \node[io] (i1) at (0,0.55) {$\xi$};
+  \node[io] (i2) at (0,-0.55) {$\eta$};
+  \foreach \c in {1,...,5}{
+    \foreach \r in {1,2,3,5,6,7}{ \node[neu] (h\c-\r) at (0.75*\c,1.6-0.4*\r) {}; }
+    \node[font=\tiny] at (0.75*\c,0.0) {$\vdots$};
+  }
+  \node[io] (o1) at (4.5,0.55) {$N_u$};
+  \node[io] (o2) at (4.5,-0.55) {$N_v$};
+  \begin{pgfonlayer}{mid}
+    \foreach \r in {1,2,3,5,6,7}{ \draw[cN!45, line width=0.2pt] (i1)--(h1-\r); \draw[cN!45, line width=0.2pt] (i2)--(h1-\r);
+                                   \draw[cN!45, line width=0.2pt] (h5-\r)--(o1); \draw[cN!45, line width=0.2pt] (h5-\r)--(o2);}
+    \foreach \c [evaluate=\c as \n using int(\c+1)] in {1,...,4}{
+      \foreach \r in {1,2,3,5,6,7}{ \foreach \s in {1,2,3,5,6,7}{ \draw[cN!35, line width=0.15pt] (h\c-\r)--(h\n-\s); } } }
+  \end{pgfonlayer}
+  \begin{pgfonlayer}{bg}
+    \node[base, fill=cS!4, draw=cS!60, fit=(i1)(i2)(o1)(o2)(h1-1)(h5-7), inner sep=5pt, rounded corners=3pt] (NNbox) {};
+  \end{pgfonlayer}
+  \node[lab, anchor=south] at (NNbox.north) {\textbf{Neural network} $N_\theta=(N_u,N_v)$\\ $5\times64$, $\tanh$, Xavier, float64; trainable $\theta=\{\mathbf W_l,\mathbf b_l\}$};
+\end{scope}
+\draw[arr] (IM.east) -- (NNbox.west|-IM.east);
+
+% ---------------- fixed physics layers ----------------
+\node[box=2.75cm] (HA) at (13.75,3.6) {\textbf{Hard ansatz}\\[1pt] $\hat u=\hat x\,N_u$\\ $\hat v=\hat y\,N_v$\\[1pt] \scriptsize symmetry conditions exact};
+\draw[arr] (NNbox.east|-HA.west) -- (HA.west);
+% skip connection
+\draw[fb] ($(IM.north)+(0,0)$) -- ++(0,2.05) -| node[lab, pos=0.25, above] {$\hat x,\hat y$ enter the ansatz directly (no trainable weights)} (HA.north);
+
+\node[box=4.0cm] (KC) at (18.0,5.15) {\textbf{Kinematics and constitutive law}\\[1pt] $\hat{\bm\varepsilon}=\tfrac12(\nabla\hat{\mathbf u}+\nabla\hat{\mathbf u}^{\top})$, first-order autodiff\\ $\hat{\bm\sigma}=\mathbb C(E,\nu):\hat{\bm\varepsilon}$, plane stress};
+\node[base, draw=cS, fill=cS!8, text width=4.0cm] (UE) at (18.0,2.75) {\textbf{\color{cS}Strain energy}\\[1pt] $\hat U_h=\sum_i w_i\,\tfrac12\hat{\bm\sigma}_i:\hat{\bm\varepsilon}_i$\\ \scriptsize domain rule};
+\node[base, draw=cW, fill=cW!8, text width=4.0cm] (WE) at (18.0,0.85) {\textbf{\color{cW}External work}\\[1pt] $\hat W_h=\sum_j w_j\,\hat{\bar{\mathbf t}}\cdot\hat{\mathbf u}_j$\\ \scriptsize loaded edge rule};
+\draw[arr] (HA.east) -- ++(0.45,0) |- (KC.west);
+\draw[arr] (KC.south) -- (UE.north);
+\draw[arrW] (HA.south) |- node[lab, pos=0.75, above] {\color{cW}$\hat{\mathbf u}$ at edge points} (WE.west);
+\begin{pgfonlayer}{bg}
+  \node[draw=cN!60, dash pattern=on 2pt off 1.5pt, rounded corners=3pt, fit=(HA)(KC)(UE)(WE), inner sep=6pt] (FX) {};
+\end{pgfonlayer}
+\node[lab, anchor=north west, font=\scriptsize\itshape] at (FX.south west) {fixed layers: no trainable parameters};
+
+% ---------------- loss, optimizer, output ----------------
+\node[loss] (L) at (18.0,-1.65) {\textbf{\color{cE}Potential energy (loss)}\\[1pt] $\hat\Pi_h=\hat U_h-\hat W_h$};
+\draw[arrS] (UE.east) -- ++(0.35,0) |- ($(L.east)+(0,0.12)$);
+\draw[arrW] (WE.south) -- (L.north);
+\node[opt, text width=4.2cm] (O) at (9.0,-1.65) {\textbf{\color{cP}Optimizer}: Adam, then L-BFGS\\[1pt] $\theta\leftarrow\theta-\eta\,\nabla_\theta\hat\Pi_h$\\ \scriptsize gradient by backpropagation};
+\draw[arr] (L.west) -- node[lab, above] {$\hat\Pi_h$} (O.east);
+\draw[fb] (O.north) -- node[lab, right] {update $\theta$} (O.north|-NNbox.south);
+\node[box=5.0cm] (OUT) at (1.5,-1.65) {\textbf{Trained network}\\[1pt] $\hat{\mathbf u}$, $\hat{\bm\sigma}$, $K_t=\hat\sigma_{yy}(R,0)$\\ \scriptsize quadrature gap $g=\hat\Pi_{h/3}-\hat\Pi_h$ (re-evaluation, no retraining)\\ \scriptsize FEM used only afterwards to report errors};
+\draw[arr] (O.west) -- node[lab, below] {budget reached} (OUT.east);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,51 @@
+{
+ "kasus": "lingkaran24",
+ "nama_kasus": "Lubang lingkaran R = 1 mm, pelat 24 mm",
+ "seed": 0,
+ "geometri": {
+  "kind": "hole",
+  "a": 1.0,
+  "b": 1.0,
+  "L": 24.0,
+  "probe_d": 0.1,
+  "kt_kirsch": 3.0
+ },
+ "n_params": 17154,
+ "n_dom": 5760,
+ "n_edge": 240,
+ "quad": {
+  "n_rho": 48,
+  "n_theta": 48,
+  "n_far": 24,
+  "rho_power": 2.0,
+  "n_edge": 240
+ },
+ "model": {
+  "layers": 5,
+  "neurons": 64,
+  "act": "tanh",
+  "optimizer": "adam_lbfgs",
+  "adam_iters": 1200,
+  "lbfgs_iters": 2000,
+  "lr": 0.003,
+  "patience": 100000,
+  "log_every": 500,
+  "max_seconds": 9000,
+  "ansatz": "log",
+  "jadwal_ditimpa": true,
+  "tag": "_pendek"
+ },
+ "Pi_final": -0.5020552108943332,
+ "Pi_halus": -0.5020552108943339,
+ "Pi_selisih": -6.661338147750939e-16,
+ "final_loss": -0.5020552108943332,
+ "iters": 3200,
+ "trac_fitur_rms": 0.03166836100623542,
+ "wall_time": 492.5970311164856,
+ "scf_busur": 3.037166527620568,
+ "scf_busur_x": 1.0,
+ "scf_busur_y": 0.0,
+ "syy_probe": 2.4549756891617083,
+ "probe_x": 1.0999999999999999,
+ "syy_apeks": 3.037166527620568
+}
